@@ -1,4 +1,4 @@
-<%@page language="java" %>
+<%@page language="java" isELIgnored="false" %>
 <!DOCTYPE html>
 <html lang="en" xml:lang="en">
 <head>
